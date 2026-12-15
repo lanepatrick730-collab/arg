@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "id": "argmod",
+  "version": "${version}",
+  "name": "ARG Horror Toolkit",
+  "description": "The Watcher, terrain tools and a leave lock for making ARG horror worlds.",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "com.argmod.ArgHorrorMod"
+    ],
+    "client": [
+      "com.argmod.client.ArgHorrorClient"
+    ]
+  },
+  "mixins": [
+    {
+      "config": "argmod.mixins.json",
+      "environment": "client"
+    }
+  ],
+  "depends": {
+    "fabricloader": ">=0.20.1",
+    "minecraft": "=26.3",
+    "java": ">=25",
+    "fabric-api": "*"
+  }
+}

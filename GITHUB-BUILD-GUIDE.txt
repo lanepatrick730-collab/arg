@@ -1,0 +1,23 @@
+BUILD THE MOD WITHOUT INSTALLING JAVA OR GRADLE ON YOUR PC
+
+This project is configured to build on GitHub's cloud runner. You will need a free GitHub account.
+
+1. Go to https://github.com/new and sign in.
+2. Create a repository named arg-horror-mod. Choose Public or Private, then click Create repository.
+3. On the new repository page, choose "uploading an existing file" (or Add file > Upload files).
+4. Open this ZIP on your PC and open the argmod folder inside it.
+5. Upload ALL the contents of that argmod folder, including the hidden .github folder. The repository root must contain build.gradle, gradle.properties, settings.gradle, src, and .github.
+   IMPORTANT: Make sure the .github/workflows/build.yml file is included. If Windows hides .github, enable View > Show > Hidden items in File Explorer.
+6. Commit the uploaded files to the main branch.
+7. Open the Actions tab in your GitHub repository. Select "Build ARG Horror Mod" on the left.
+8. If the workflow has not started automatically, click "Run workflow" > "Run workflow".
+9. Wait for the run to finish with a green check. Open that run and scroll to Artifacts.
+10. Download arg-horror-mod-jar. Extract it. The mod .jar will be inside.
+11. Put the .jar in your Minecraft instance's mods folder. You need Fabric Loader and Fabric API for the exact Minecraft version configured in gradle.properties.
+
+If the build fails:
+- Open the failed run in Actions.
+- Click the failed "Build mod" step and copy the error text here, or send a screenshot.
+- Do not download any JAR unless the build succeeded and the artifact is present.
+
+This workflow builds on GitHub's hosted Linux machine using Java 25 and Gradle. It does not install either on your computer.
